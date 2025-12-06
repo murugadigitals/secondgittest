@@ -31,6 +31,7 @@
         nav ul li:hover{
             color: red;
             text-transform: uppercase;
+            text-shadow: 0 0 10px  white;
         }
         .imgSize{
             width: 300px;
@@ -58,10 +59,17 @@
         <h1>Welcome to Our Website</h1>
         <p>This is a sample webpage using Bootstrap for styling and layout.</p>
     </main>
-    <div class="course" style="text-align: center;">
-        <img src="./public/images/ashika.jpg" alt="" class="imgSize">
-        <img src="./public/images/kajal.jpg" alt="" class="imgSize">
-        <img src="./public/images/mb.jpg" alt="" class="imgSize">
+    <div class="d-flex justify-content-center">
+        <div>
+            <img src="./public/images/ashika.jpg" alt="" class="imgSize"><br>
+            <label for="">Ashika Ranganath</label>
+        </div>
+        <div>
+            <img src="./public/images/kajal.jpg" alt="" class="imgSize">
+        </div>
+        <div>
+            <img src="./public/images/mb.jpg" alt="" class="imgSize">
+        </div>
     </div>
     
 </body>
